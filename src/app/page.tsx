@@ -25,8 +25,8 @@ import vanCarnival1 from "@/images/van-carnival-1.webp";
 import vanCarnival2 from "@/images/van-carnival-2.webp";
 import vanCarnival3 from "@/images/van-carnival-3.webp";
 import vanCarnival4 from "@/images/van-carnival-4.webp";
-import pajero1 from "@/images/pajero-1.webp";
-import pajero2 from "@/images/pajero-2.webp";
+import jaguar1 from "@/images/jaguar-1.jpg";
+import jaguar2 from "@/images/jaguar-2.jpg";
 import kiaSportage from "@/images/kia-sportage.jpeg";
 import minibusFront from "@/images/minibus-exterior-front.webp";
 import minibusSide from "@/images/minibus-exterior-side.webp";
@@ -45,11 +45,11 @@ const vanImages = [
   { src: vanCarnival4, alt: "Intérieur spacieux et climatisé du Van Kia Carnival pour passagers et bagages" },
 ];
 
-// Images du carrousel SUV (mix Pajero & Kia Sportage - 3 photos)
+// Images du carrousel SUV (mix Jaguar F-Pace & Kia Sportage - 3 photos)
 const suvImages = [
-  { src: pajero1, alt: "SUV Mitsubishi Pajero avec chauffeur privé à Dakar" },
+  { src: jaguar1, alt: "SUV Jaguar F-Pace bleu nuit avec chauffeur privé à Dakar" },
   { src: kiaSportage, alt: "SUV Kia Sportage blanc élégant et tout confort" },
-  { src: pajero2, alt: "SUV Mitsubishi Pajero haut de gamme pour les trajets au Sénégal" },
+  { src: jaguar2, alt: "SUV Jaguar F-Pace haut de gamme au coucher du soleil à Dakar" },
 ];
 
 const minibusImages = [
@@ -684,7 +684,7 @@ export default function Home() {
                 </div>
               </article>
 
-              {/* Carte Véhicule 2 : SUV (Mitsubishi Pajero & Kia Sportage) */}
+              {/* Carte Véhicule 2 : SUV (Jaguar F-Pace & Kia Sportage) */}
               <article className="flex h-full flex-col overflow-hidden rounded-[20px] border border-white/8 bg-ink-900 shadow-[0_8px_32px_rgba(0,0,0,0.3)]">
                 {/* Carrousel d'images automatique 2s */}
                 <div className="relative aspect-video overflow-hidden">
