@@ -62,6 +62,10 @@ export const metadata: Metadata = {
     description:
       "Transferts aéroport, location avec chauffeur et excursions. SUV, vans et minibus adaptés à votre groupe, avec prix annoncé à l'avance.",
   },
+  // Vérification du domaine dans Meta Business (Sécurité de la marque → Domaines)
+  other: {
+    "facebook-domain-verification": "tvlvz82gzitkvam66a334jv3453fv2",
+  },
 };
 
 // Identifiant public du Meta Pixel (Gestionnaire d'événements Meta)
