@@ -17,10 +17,11 @@ Single-page marketing site (French copy) for a premium private-driver / airport-
 ## Architecture
 
 - `src/app/page.tsx` — the entire landing page in one large `"use client"` component (`Home`). All sections (hero, services, fleet carousels, destinations scroller, CTAs, footer) live here. Key shared constants at the top:
-  - `WHATSAPP_NUMBER` / `defaultWaLink` — every booking CTA is a `wa.me` link; change the number here only.
+  - `defaultWaLink` (from `src/lib/whatsapp.ts`) — every booking CTA is a `wa.me` link; change the number in that file only.
   - `vanImages`, `suvImages`, `minibusImages` — fleet carousel photos, statically imported from `src/images/` and auto-rotated every 2s by a single interval.
   - Hero uses `getImageProps` to serve separate desktop/mobile art-directed images via `<picture>`.
   - A floating mobile CTA appears once the hero CTA (`heroCtaRef`) scrolls out of view.
+- `src/app/location-avec-chauffeur/page.tsx` and `src/app/transfert-aeroport/page.tsx` — ad-campaign landing pages (server components, no navigation, WhatsApp CTAs only), built from shared blocks in `src/components/landing.tsx`.
 - `src/app/layout.tsx` — fonts (Inter, Instrument Serif via `next/font/google`; General Sans via `next/font/local` from `src/app/fonts/`), SEO `metadata` (`metadataBase` is the production domain) and `viewport`.
 - `src/app/opengraph-image.tsx` generates the social card; `twitter-image.tsx` re-exports it. `icon.tsx` / `apple-icon.tsx` generate favicons in code.
 - `src/app/globals.css` — Tailwind v4 `@theme` defines the brand palette (`ink`, `gold`, `terracotta`, `cream`, `sand`, `mist`, `stone`, `whatsapp`, …). Use these tokens (`bg-ink`, `text-gold`) rather than raw hex values. There is no `tailwind.config` file.

@@ -19,6 +19,7 @@ import {
   UserCheck,
 } from "lucide-react";
 
+import { defaultWaLink } from "@/lib/whatsapp";
 import heroDesktop from "@/images/hero-van-desktop.webp";
 import heroMobile from "@/images/hero-van-mobile.webp";
 import vanCarnival1 from "@/images/van-carnival-1.webp";
@@ -32,10 +33,6 @@ import minibusFront from "@/images/minibus-exterior-front.webp";
 import minibusSide from "@/images/minibus-exterior-side.webp";
 import minibusSeats from "@/images/minibus-interior-seats.webp";
 import minibusRear from "@/images/minibus-interior-rear.webp";
-
-// Lien WhatsApp direct : le client rédige son propre message.
-const WHATSAPP_NUMBER = "221782087080";
-const defaultWaLink = `https://wa.me/${WHATSAPP_NUMBER}`;
 
 // Images du carrousel Van (Kia Carnival - 4 photos)
 const vanImages = [
