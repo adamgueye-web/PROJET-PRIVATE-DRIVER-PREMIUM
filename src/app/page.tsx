@@ -506,7 +506,7 @@ export default function Home() {
                   </span>
                   <span className="shrink-0 text-[19px] font-semibold whitespace-nowrap text-gold tabular-nums md:text-right">
                     <span className="mr-1.5 text-sm font-normal text-mist md:hidden">dès</span>
-                    30 000 FCFA
+                    35 000 FCFA
                   </span>
                 </div>
               </div>
@@ -568,16 +568,19 @@ export default function Home() {
               {/* Ligne Tarif 5 */}
               <div className="grid items-center border-t border-white/8 px-5 py-5 md:grid-cols-[2.4fr_1fr_1fr] md:gap-4 md:px-6 md:py-5.5">
                 <span className="text-[17px] text-white">
-                  Mise à disposition Dakar
+                  Location avec chauffeur
+                  <span className="mt-1 block text-sm text-mist md:mt-0 md:inline md:text-[17px]">
+                    {" "}(hors carburant et péage)
+                  </span>
                 </span>
                 <div className="mt-3.5 flex items-center justify-between gap-4 md:mt-0 md:contents">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-white/6 px-2.5 py-1 text-sm whitespace-nowrap text-mist tabular-nums md:bg-transparent md:px-0 md:py-0 md:text-base">
                     <Clock className="size-3.5 shrink-0 md:hidden" aria-hidden="true" />
-                    journée (8h)
+                    selon besoin
                   </span>
                   <span className="shrink-0 text-[19px] font-semibold whitespace-nowrap text-gold tabular-nums md:text-right">
                     <span className="mr-1.5 text-sm font-normal text-mist md:hidden">dès</span>
-                    90 000 FCFA
+                    40 000 FCFA
                   </span>
                 </div>
               </div>
@@ -585,8 +588,9 @@ export default function Home() {
 
             <div className="mt-7 flex flex-wrap items-center justify-between gap-6">
               <p className="max-w-[620px] text-base leading-relaxed text-mist">
-                Les tarifs affichés incluent le carburant, le péage, le chauffeur
-                et l&apos;attente. Pas de supplément bagage ni de majoration de nuit.
+                Transferts : carburant, péage, chauffeur et attente inclus, sans
+                supplément bagage ni majoration de nuit. Location : prix selon le
+                véhicule et la destination, carburant et péage à votre charge.
                 Tarif minibus sur devis selon le trajet et la taille du groupe.
               </p>
               <a
